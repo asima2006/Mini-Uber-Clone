@@ -1,0 +1,24 @@
+{
+  "name": "mini-uber-passenger-app",
+  "version": "1.0.0",
+  "description": "Mini-Uber passenger mobile app",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "^54.0.10",
+    "expo-location": "~19.0.7",
+    "react": "19.1.0",
+    "react-native": "0.81.4",
+    "react-native-maps": "1.20.1",
+    "socket.io-client": "^4.7.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0"
+  },
+  "private": true
+}
