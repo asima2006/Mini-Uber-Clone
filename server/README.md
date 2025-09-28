@@ -4,11 +4,11 @@ Backend Node.js server for the Mini-Uber ride-sharing application with real-time
 
 ## Features
 
-- **Real-time Communication**: Socket.IO for bidirectional driver-passenger communication
-- **Spatial Queries**: Redis GEO commands for efficient nearest-driver lookups
-- **Google Maps Integration**: Directions API for route calculation and ETA
-- **Ride Management**: Complete ride lifecycle from request to completion
-- **PostgreSQL Logging**: Audit trail of all ride transactions
+- Real-time Communication: Socket.IO for bidirectional driver-passenger communication
+- Spatial Queries: Redis GEO commands for efficient nearest-driver lookups
+- Google Maps Integration: Directions API for route calculation and ETA
+- Ride Management: Complete ride lifecycle from request to completion
+- PostgreSQL Logging: Audit trail of all ride transactions
 
 ## Quick Start
 

@@ -2,7 +2,7 @@
 
 A complete, production-ready monorepo implementing a Mini-Uber application with real-time ride tracking, built with Node.js, React Native (Expo), Socket.IO, and Redis.
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -28,7 +28,7 @@ A complete, production-ready monorepo implementing a Mini-Uber application with 
 └─────────────────────────────────────────────────────────────────────┘
 ```
 
-## 🔧 Technology Stack
+## Technology Stack
 
 ### Backend (`/server`)
 - **Node.js** + **Express** - REST API server
@@ -43,7 +43,7 @@ A complete, production-ready monorepo implementing a Mini-Uber application with 
 - **Socket.IO Client** - Real-time communication
 - **Expo Location** - GPS location services
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Mini-Uber-App/
@@ -77,7 +77,7 @@ Mini-Uber-App/
 └── README.md                  # This file
 ```
 
-## 🗄️ Redis Schema
+## Redis Schema
 
 ### GEO Spatial Data
 ```
@@ -114,7 +114,7 @@ Fields:
   - meta: <JSON_passenger_metadata>
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Node.js (v16+)
@@ -177,7 +177,7 @@ npm start
 # For iOS simulator: npm run ios
 ```
 
-## 🔧 Environment Configuration
+## Environment Configuration
 
 ### Server Environment Variables (`.env`)
 ```bash
@@ -219,7 +219,7 @@ Edit `app.json` in both driver-app and passenger-app:
 }
 ```
 
-## 🧪 Testing & Validation
+## Testing & Validation
 
 ### Automated End-to-End Test
 ```bash
@@ -289,7 +289,7 @@ cd passenger-app && npm start
    - Ride data is logged to PostgreSQL
    - Driver returns to "Online" status
 
-## 📡 Socket.IO API Reference
+## Socket.IO API Reference
 
 ### Client → Server Events
 
@@ -410,7 +410,7 @@ socket.emit('rideRequest', {
 }
 ```
 
-## 🛠️ Development Notes
+## Development Notes
 
 ### Network Configuration
 - **Development**: Apps connect to `http://10.0.2.2:3000` (Android) or `http://localhost:3000` (iOS)
@@ -436,7 +436,7 @@ socket.emit('rideRequest', {
 - Add monitoring and logging (Winston, PM2)
 - Use environment-specific configurations
 
-## 🚨 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -465,11 +465,11 @@ docker-compose restart redis
 2. For iOS: Check Privacy settings
 3. For Android: Check App permissions in Settings
 
-## 📜 License
+## License
 
 MIT License - see LICENSE file for details.
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create feature branch (`git checkout -b feature/amazing-feature`)
@@ -477,7 +477,7 @@ MIT License - see LICENSE file for details.
 4. Push to branch (`git push origin feature/amazing-feature`)
 5. Open Pull Request
 
-## 📞 Support
+## Support
 
 For issues and questions:
 - Create an issue on GitHub
@@ -486,4 +486,4 @@ For issues and questions:
 
 ---
 
-**Built with ❤️ for real-time ride sharing experiences**
+**Built for real-time ride sharing experiences**

@@ -4,11 +4,11 @@ React Native driver application built with Expo for the Mini-Uber ride-sharing p
 
 ## Features
 
-- **Online/Offline Toggle**: Control availability for ride requests
-- **Real-time Ride Requests**: Receive and respond to passenger requests
-- **Route Simulation**: Simulate movement along polyline for demo purposes
-- **Live Location Updates**: Send periodic location updates during rides
-- **Interactive Maps**: React Native Maps integration with driver tracking
+- Online/Offline Toggle: Control availability for ride requests
+- Real-time Ride Requests: Receive and respond to passenger requests
+- Route Simulation: Simulate movement along polyline for demo purposes
+- Live Location Updates: Send periodic location updates during rides
+- Interactive Maps: React Native Maps integration with driver tracking
 
 ## Quick Start
 

@@ -4,11 +4,11 @@ React Native passenger application built with Expo for the Mini-Uber ride-sharin
 
 ## Features
 
-- **Interactive Map**: Tap to select pickup and drop-off locations
-- **Ride Requests**: Request rides with real-time driver matching
-- **Live Driver Tracking**: Real-time driver location updates on map
-- **ETA Updates**: Dynamic estimated time of arrival
-- **Ride Status**: Complete ride lifecycle tracking
+- Interactive Map: Tap to select pickup and drop-off locations
+- Ride Requests: Request rides with real-time driver matching
+- Live Driver Tracking: Real-time driver location updates on map
+- ETA Updates: Dynamic estimated time of arrival
+- Ride Status: Complete ride lifecycle tracking
 
 ## Quick Start
 
